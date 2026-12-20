@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "domain": "intent",
+  "package": "spacemit-intent",
+  "package_version": "0.1.2",
+  "base_url": "https://archive.spacemit.com/spacemit-ai/model_zoo/intent/",
+  "models": [
+    {
+      "id": "laya-multilingual-v1",
+      "display_name": "Laya 多语意图识别 v1",
+      "tasks": [
+        "text-classification"
+      ],
+      "revision": "1",
+      "default": true,
+      "files": [
+        {
+          "url": "laya-multilingual-v1.tar.gz",
+          "size": 707484349,
+          "md5": "634946e98f590e141bda5e3fe1b64a1e",
+          "sha256": "d6f101126b3c402159c02252e5c76da810284a483eddcb189bac88da5aeffd2b",
+          "unpack": "tar.gz",
+          "target": "."
+        }
+      ],
+      "check": [
+        "laya-multilingual-v1/model.onnx",
+        "laya-multilingual-v1/base.data",
+        "laya-multilingual-v1/config.json",
+        "laya-multilingual-v1/tokenizer.json",
+        "laya-multilingual-v1/tokenizer-chars.bin",
+        "laya-multilingual-v1/tokenizer-merges.bin",
+        "laya-multilingual-v1/spacemit_ep.json"
+      ],
+      "load_path": "laya-multilingual-v1",
+      "engine": {
+        "backend": "laya"
+      },
+      "file_sha256": {
+        "model.onnx": "275285f76a6d81874d875a2b4be37497390750100a0a1a120a658a310e3bfe7f",
+        "base.data": "94af9dce337414df53cdc2293402096cfd2d94420d9d950f617cefd69690c043",
+        "config.json": "9a669a70961064c3c6cc76d2afb8bc5fb10dcd8349bb66e5f7b9b1afb74440d5",
+        "tokenizer.json": "81e6ab19a7e54eb93072d53cdb01729ce118a88d7292b9e478bc8e9696dac7de",
+        "tokenizer-chars.bin": "77cfb2ddc945674e3be155ba778c7b396cbc6290ec8526563e96ff2e8adbc45c",
+        "tokenizer-merges.bin": "b3b1752af9fceb91bcbe7f946188c4b61b7ceffa24cd429921063bc4538f36f8",
+        "spacemit_ep.json": "003dd40dd58f8883a802e03b854cdb241d064696fa37006afbeb6e38990e18ba"
+      }
+    },
+    {
+      "id": "laya-go2-pilot-q-v1",
+      "display_name": "Laya Go2 pilot-q v1",
+      "tasks": [
+        "text-classification"
+      ],
+      "revision": "1",
+      "default": false,
+      "files": [
+        {
+          "url": "laya-go2-pilot-q-v1.tar.gz",
+          "size": 707493328,
+          "md5": "9c5229c01fa8f9754051482b530fec11",
+          "sha256": "1a21e5f7b50db6d6fe73d507d8865c72a7d56aad426dff04f3d997f4a5f8b8b4",
+          "unpack": "tar.gz",
+          "target": "."
+        }
+      ],
+      "check": [
+        "laya-go2-pilot-q-v1/LICENSE",
+        "laya-go2-pilot-q-v1/MODEL.md",
+        "laya-go2-pilot-q-v1/NOTICE",
+        "laya-go2-pilot-q-v1/base.data",
+        "laya-go2-pilot-q-v1/config.json",
+        "laya-go2-pilot-q-v1/model.onnx",
+        "laya-go2-pilot-q-v1/shape-options.json",
+        "laya-go2-pilot-q-v1/spacemit_ep.json",
+        "laya-go2-pilot-q-v1/tokenizer-chars.bin",
+        "laya-go2-pilot-q-v1/tokenizer-merges.bin",
+        "laya-go2-pilot-q-v1/tokenizer.json"
+      ],
+      "load_path": "laya-go2-pilot-q-v1",
+      "engine": {
+        "backend": "laya"
+      },
+      "file_sha256": {
+        "LICENSE": "88ba091190e89183f03b010a525816659b2f5cf99b8d1db9099744e74bcd6458",
+        "MODEL.md": "809212bae93c40635c6deaa23507be1b2193276e1fa0c98c7ccbd611033f05b0",
+        "NOTICE": "82802a0249d5d23ad48a9170a2dae4d5ada1c002638a958ec6723ae13659c432",
+        "base.data": "fe533abe17750d6be204fc28de92f4bb581b3b69111e115657f0453402e3c4dd",
+        "config.json": "8cbed957c5f1c87d33d93b6839bb5807381e1bf1f10f058463ee007d5d6ab794",
+        "model.onnx": "ac567d5e140341afd0763024376085b50e9673e8b971f16cefb0fecf86f3f33b",
+        "shape-options.json": "ee2363e3186fcfe4f2f5b0a9f93c3c00ecf33ef74e1749eb013d6293390b3384",
+        "spacemit_ep.json": "efcae3640c025d5ae1489127540d6fb03ea22abb9aedd3f0f8a4eb490d239bde",
+        "tokenizer-chars.bin": "77cfb2ddc945674e3be155ba778c7b396cbc6290ec8526563e96ff2e8adbc45c",
+        "tokenizer-merges.bin": "b3b1752af9fceb91bcbe7f946188c4b61b7ceffa24cd429921063bc4538f36f8",
+        "tokenizer.json": "81e6ab19a7e54eb93072d53cdb01729ce118a88d7292b9e478bc8e9696dac7de"
+      }
+    },
+    {
+      "id": "kev-0.8b-q8",
+      "display_name": "Kev 0.8B Q8_0 (GGUF)",
+      "tasks": [
+        "text-classification"
+      ],
+      "revision": "1",
+      "default": false,
+      "files": [
+        {
+          "url": "Kev-0.8B-Q8_0.gguf",
+          "size": 812406304,
+          "md5": "473722d38eecdc6e473e3afada1fae8b",
+          "sha256": "27278f34eb3273bceea4c053dc50dd61a5161da21a718c4aacdf8fd5830771d0",
+          "target": "Kev-0.8B-Q8_0.gguf"
+        }
+      ],
+      "load_path": "Kev-0.8B-Q8_0.gguf",
+      "engine": {
+        "backend": "kev"
+      }
+    }
+  ]
+}

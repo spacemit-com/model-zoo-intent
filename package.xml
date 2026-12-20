@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>spacemit-intent</name>
+  <version>0.1.2</version>
+  <description>Laya and Kev intent decision backends using system ONNX Runtime / llama-server</description>
+  <system_depend arch="riscv64">spacemit-onnxruntime</system_depend>
+  <system_depend>pybind11-dev</system_depend>
+  <system_depend>curl</system_depend>
+  <system_depend>python3-dev</system_depend>
+  <system_depend>python3-build</system_depend>
+  <system_depend>python3-wheel</system_depend>
+  <system_depend>python3-setuptools</system_depend>
+  <export>
+    <build_type>cmake</build_type>
+  </export>
+</package>

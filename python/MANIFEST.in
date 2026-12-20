@@ -1,0 +1,9 @@
+# Bundle the C++ source tree so that an sdist can build the native extension
+# without the original repository checkout.
+graft _native
+prune _native/build
+prune _native/.git
+include _native/CMakeLists.txt
+recursive-include _native/src *.cpp *.hpp *.h
+recursive-include _native/include *.h *.hpp
+recursive-include _native/cmake *.cmake *.in

@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "kind": "intent-benchmark-run",
+  "run_id": "d54dc430d992491c81aa8459e502fe52",
+  "timestamp": "2026-12-09T07:02:09.758288+00:00",
+  "source_ref": "collector-archive-sha256:032bed5fb1d9a1974f5b2133ef37a11ff0e87832845f1c9f8ca8a6be6e7d3853; sdk-archive-sha256:e7c7723b29796f002bd26d0aa608d5422843382197b09c52e8dc86d5ef53caef",
+  "workload_version": "intent-mixed-v1",
+  "environment": {
+    "machine": "riscv64",
+    "host": "node-525fc18b50c78ffacd44",
+    "kernel": "6.18.3-generic",
+    "python": "3.14.4",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "results": [
+    {
+      "scenario": {
+        "concurrency": 1,
+        "runs": 100,
+        "questions": 5,
+        "sequence_length": "medium",
+        "warmup_requests": 5
+      },
+      "warmup": [
+        {
+          "ms": 194.945699
+        },
+        {
+          "ms": 406.303125
+        },
+        {
+          "ms": 416.50776
+        },
+        {
+          "ms": 208.265712
+        },
+        {
+          "ms": 187.645372
+        }
+      ],
+      "outcomes": [
+        {
+          "ms": 221.272991
+        },
+        {
+          "ms": 209.067962
+        },
+        {
+          "ms": 215.310469
+        },
+        {
+          "ms": 210.563468
+        },
+        {
+          "ms": 190.296651
+        },
+        {
+          "ms": 219.819152
+        },
+        {
+          "ms": 209.627725
+        },
+        {
+          "ms": 215.60183
+        },
+        {
+          "ms": 211.281389
+        },
+        {
+          "ms": 192.136597
+        },
+        {
+          "ms": 220.635692
+        },
+        {
+          "ms": 212.558781
+        },
+        {
+          "ms": 216.697314
+        },
+        {
+          "ms": 213.118002
+        },
+        {
+          "ms": 191.704578
+        },
+        {
+          "ms": 222.530219
+        },
+        {
+          "ms": 213.219913
+        },
+        {
+          "ms": 218.267191
+        },
+        {
+          "ms": 212.700857
+        },
+        {
+          "ms": 194.918243
+        },
+        {
+          "ms": 221.213288
+        },
+        {
+          "ms": 214.885576
+        },
+        {
+          "ms": 217.430527
+        },
+        {
+          "ms": 211.947396
+        },
+        {
+          "ms": 195.583543
+        },
+        {
+          "ms": 222.370227
+        },
+        {
+          "ms": 214.464141
+        },
+        {
+          "ms": 218.453891
+        },
+        {
+          "ms": 215.634079
+        },
+        {
+          "ms": 194.494308
+        },
+        {
+          "ms": 223.581707
+        },
+        {
+          "ms": 214.789998
+        },
+        {
+          "ms": 218.871953
+        },
+        {
+          "ms": 214.997738
+        },
+        {
+          "ms": 195.486506
+        },
+        {
+          "ms": 222.857786
+        },
+        {
+          "ms": 214.63659
+        },
+        {
+          "ms": 218.330231
+        },
+        {
+          "ms": 213.669558
+        },
+        {
+          "ms": 193.948212
+        },
+        {
+          "ms": 221.003092
+        },
+        {
+          "ms": 215.342054
+        },
+        {
+          "ms": 216.651361
+        },
+        {
+          "ms": 215.200478
+        },
+        {
+          "ms": 193.401741
+        },
+        {
+          "ms": 223.274724
+        },
+        {
+          "ms": 213.69714
+        },
+        {
+          "ms": 218.899869
+        },
+        {
+          "ms": 213.94946
+        },
+        {
+          "ms": 194.89583
+        },
+        {
+          "ms": 221.121461
+        },
+        {
+          "ms": 214.785334
+        },
+        {
+          "ms": 218.341023
+        },
+        {
+          "ms": 215.704744
+        },
+        {
+          "ms": 193.190878
+        },
+        {
+          "ms": 222.426477
+        },
+        {
+          "ms": 214.519598
+        },
+        {
+          "ms": 220.276631
+        },
+        {
+          "ms": 214.263945
+        },
+        {
+          "ms": 196.640823
+        },
+        {
+          "ms": 222.612717
+        },
+        {
+          "ms": 215.274642
+        },
+        {
+          "ms": 217.897922
+        },
+        {
+          "ms": 213.95017
+        },
+        {
+          "ms": 193.976212
+        },
+        {
+          "ms": 224.159304
+        },
+        {
+          "ms": 215.432426
+        },
+        {
+          "ms": 217.529484
+        },
+        {
+          "ms": 214.606219
+        },
+        {
+          "ms": 193.576816
+        },
+        {
+          "ms": 223.665163
+        },
+        {
+          "ms": 214.626885
+        },
+        {
+          "ms": 219.357972
+        },
+        {
+          "ms": 213.820844
+        },
+        {
+          "ms": 195.53484
+        },
+        {
+          "ms": 222.946618
+        },
+        {
+          "ms": 214.734171
+        },
+        {
+          "ms": 218.158743
+        },
+        {
+          "ms": 213.243624
+        },
+        {
+          "ms": 194.349152
+        },
+        {
+          "ms": 222.05129
+        },
+        {
+          "ms": 215.087903
+        },
+        {
+          "ms": 217.297496
+        },
+        {
+          "ms": 215.325308
+        },
+        {
+          "ms": 192.820023
+        },
+        {
+          "ms": 223.105402
+        },
+        {
+          "ms": 213.68131
+        },
+        {
+          "ms": 216.913267
+        },
+        {
+          "ms": 213.813928
+        },
+        {
+          "ms": 192.428586
+        },
+        {
+          "ms": 221.726558
+        },
+        {
+          "ms": 213.499529
+        },
+        {
+          "ms": 218.575263
+        },
+        {
+          "ms": 214.595554
+        },
+        {
+          "ms": 194.934621
+        },
+        {
+          "ms": 222.945495
+        },
+        {
+          "ms": 214.173493
+        },
+        {
+          "ms": 218.64976
+        },
+        {
+          "ms": 213.207627
+        },
+        {
+          "ms": 193.355122
+        }
+      ],
+      "metrics": {
+        "successful": 100,
+        "errors": 0,
+        "wall_s": 21.246829782,
+        "qps": 4.706584512891355,
+        "error_rate": 0.0,
+        "p50_ms": 214.837787,
+        "p95_ms": 222.946618,
+        "p99_ms": 223.665163
+      },
+      "rss_mib": {
+        "scope": "sdk_process_only",
+        "before": 1248.921875,
+        "after": 1248.9375,
+        "server": null
+      }
+    }
+  ],
+  "status": "ok",
+  "models": {
+    "base.data": "94af9dce337414df53cdc2293402096cfd2d94420d9d950f617cefd69690c043",
+    "config.json": "9a669a70961064c3c6cc76d2afb8bc5fb10dcd8349bb66e5f7b9b1afb74440d5",
+    "model.onnx": "275285f76a6d81874d875a2b4be37497390750100a0a1a120a658a310e3bfe7f",
+    "tokenizer-chars.bin": "77cfb2ddc945674e3be155ba778c7b396cbc6290ec8526563e96ff2e8adbc45c",
+    "tokenizer-merges.bin": "b3b1752af9fceb91bcbe7f946188c4b61b7ceffa24cd429921063bc4538f36f8",
+    "tokenizer.json": "81e6ab19a7e54eb93072d53cdb01729ce118a88d7292b9e478bc8e9696dac7de",
+    "spacemit_ep.json": "003dd40dd58f8883a802e03b854cdb241d064696fa37006afbeb6e38990e18ba"
+  },
+  "workload_sha256": "660e9b0421557cd19b22a7111ff6358430db5b76610bf053a123e3c77045b9c8",
+  "load_ms": 1792.632197,
+  "native_extension": {
+    "path": "_spacemit_intent.cpython-314-riscv64-linux-gnu.so",
+    "sha256": "8f4fbda2977271243caf21aed6a134eb1e21c5313468e4d96918fc4b2c8a3d58"
+  },
+  "config": {
+    "backend": "laya",
+    "provider": "spacemit",
+    "sdk_threads": 8,
+    "pad_multiple": 0,
+    "server_threads": null,
+    "server_sha256": null,
+    "server_argv": null,
+    "server_libraries": null,
+    "runtime": "1.24.2+spacemit.a1",
+    "runtime_libraries": {
+      "/usr/lib/libonnxruntime.so.1.24.2+spacemit.a1": "ce51cfe1b6f16f2cf58c7c8c7cc850945c25481933daa68b8d69f5e08352e02e",
+      "/usr/lib/libspacemit_ep.so.2.0.8+20261201": "9440914f1cb602ac2ef5250083ba0feee0b9a95a0fdbad5503f6e508fdeb13a9",
+      "/usr/lib/libspert.so.0.7.1": "34c85d4da410c4b982902a1578d6bb1a90002e62e5dc7be14a5b158da62460cc",
+      "/usr/lib/libspine_tcm.so.3.0.1": "cafb7ae99e0490e3df2f5b29c44c41e87dc07413a85bf19e7f4e68c0e99c4e2b"
+    },
+    "ep_environment": {
+      "SPACEMIT_EP_DENSE_ACCURACY_LEVEL": "2",
+      "SPACEMIT_EP_DISABLE_FLOAT16_EPILOGUE": "1",
+      "SPACEMIT_EP_DISABLE_OP_NAME_FILTER": "/Cast;/Cast_3;/Cast_4;/Clip;/Clip_1;/Clip_2;/Div;/Div_1;/Equal;/Log;/Log_1;/Not;/Not_1;/ReduceSum;/ReduceSum_1;/Softmax;/TopK;/Where;/Where_1;/encoder/Abs;/encoder/Cast_1;/encoder/Cast_2;/encoder/Equal;/encoder/LessOrEqual;/encoder/Not;/encoder/Range;/encoder/Range_1;/encoder/Sub_1;/encoder/Where;/encoder/Where_1;/encoder/Where_2;/encoder/final_norm/LayerNormalization;/encoder/layers.0/attn/rotary_emb/Cast_1;/layers.0/ConstantOfShape;/layers.0/Where",
+      "SPACEMIT_EP_ENABLE_DIRECT_FP32_MATMUL": "1",
+      "SPACEMIT_EP_ENABLE_DYNAMIC_MEMORY_REUSE": "1",
+      "SPACEMIT_EP_ENABLE_GELU_GATE_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_ORDERED_ADD_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_RESIDUAL_MATMUL_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_RESIDUAL_QUANTIZE_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_ROTARY_MUL_ADD_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_SUBGRAPH_FUSION": "1",
+      "SPACEMIT_EP_ENABLE_TENSOR_PARTITIONS": "1",
+      "SPACEMIT_EP_INTRA_THREAD_NUM": "8",
+      "SPACEMIT_EP_SOFTMAX_RVV256_NAMES": "/encoder/layers.10/attn/Softmax;/encoder/layers.11/attn/Softmax;/encoder/layers.12/attn/Softmax;/encoder/layers.13/attn/Softmax;/encoder/layers.14/attn/Softmax;/encoder/layers.15/attn/Softmax;/encoder/layers.16/attn/Softmax;/encoder/layers.17/attn/Softmax;/encoder/layers.18/attn/Softmax;/encoder/layers.19/attn/Softmax;/encoder/layers.20/attn/Softmax;/encoder/layers.21/attn/Softmax;/encoder/layers.7/attn/Softmax;/encoder/layers.8/attn/Softmax;/encoder/layers.9/attn/Softmax"
+    }
+  },
+  "first_call_ms": 6891.568772
+}

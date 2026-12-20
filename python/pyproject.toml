@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacemit-intent"
+version = "0.1.2"
+description = "SpacemiT Laya and Kev intent inference SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "SpacemiT" }]
+license-files = ["LICENSE"]
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "." }
+packages = ["spacemit_intent"]
+zip-safe = false
+
+[tool.setuptools.package-data]
+spacemit_intent = ["model_manifest.json"]

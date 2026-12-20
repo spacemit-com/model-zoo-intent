@@ -1,0 +1,123 @@
+module: components/model_zoo/intent
+
+tests:
+  - name: intent-frontend-contract
+    description: Checks ordered requests, Unicode, malformed input and Laya result decoding without model inference.
+    category: functional
+    scopes: [pr]
+    timeout_s: 120
+    workdir: sdk
+    command: |
+      bash components/model_zoo/intent/tests/test_contract.sh
+
+  - name: intent-model-fetch
+    description: Installs, repairs and rejects model releases served from a local file:// fixture, no network.
+    category: functional
+    scopes: [pr]
+    timeout_s: 120
+    workdir: sdk
+    command: |
+      bash components/model_zoo/intent/tests/test_model_fetch.sh
+
+  - name: intent-kev-contract
+    description: Exercises KevBackend's real C++ HTTP client against a fake llama-server; validates request forwarding,
+      answer/probability ordering, numeric rounding, score limit, config validation and HTTP error/timeout mapping.
+    category: functional
+    scopes: [pr]
+    timeout_s: 120
+    workdir: sdk
+    command: |
+      bash components/model_zoo/intent/tests/test_kev_contract.sh
+
+  - name: intent-kev-integration
+    description: >-
+      Runtime integration contract on K3: starts the real llama-server through the SDK, exercises
+      all question types, validates API schema/probability ranges, rejects invalid requests and
+      records latency. It does not score business-semantic labels; repeated choice/probability
+      behavior is recorded as a diagnostic. Requires SPACEMIT_INTENT_KEV_MODEL_DIR and SPACEMIT_INTENT_KEV_SERVER_PATH.
+    category: functional
+    scopes: [manual, release]
+    timeout_s: 600
+    workdir: sdk
+    command: |
+      PYTHONPATH="components/model_zoo/intent/build/python${PYTHONPATH:+:$PYTHONPATH}" \
+        python3 components/model_zoo/intent/tests/test_kev_integration.py \
+          --model-dir "$SPACEMIT_INTENT_KEV_MODEL_DIR" \
+          --server-path "$SPACEMIT_INTENT_KEV_SERVER_PATH"
+
+  - name: intent-laya-runtime-integration
+    description: >-
+      Runtime integration contract on K3: exercises real Laya inference, API response schema,
+      invalid requests, dynamic shapes and serialized concurrency. It does not score
+      business-semantic labels; numerical shape-dependent differences are reported separately.
+      Requires SPACEMIT_INTENT_MODEL_DIR and the installed spacemit-intent Python bindings.
+    category: functional
+    scopes: [manual, release]
+    timeout_s: 1200
+    workdir: sdk
+    command: |
+      set -eu
+      PYTHONPATH="components/model_zoo/intent/build/python${PYTHONPATH:+:$PYTHONPATH}" \
+        python3 components/model_zoo/intent/tests/test_integration.py \
+          --model-dir "$SPACEMIT_INTENT_MODEL_DIR" \
+          --request components/model_zoo/intent/examples/request.json \
+          --provider spacemit --threads 4 --pad-multiple 0 --runs 15
+
+  - name: intent-manifest-contract
+    description: >-
+      Checks the model manifest offline: the packaging declarations that ship it,
+      package/version identity against pyproject.toml, load_path and check coverage,
+      and the archive base_url shared with src/model_fetch.cpp.
+    category: functional
+    scopes: [pr]
+    timeout_s: 120
+    workdir: sdk
+    command: |
+      set -eu
+      cd components/model_zoo/intent
+      python3 -m unittest discover -s tests -p 'test_model_manifest_contract.py'
+      python3 -m unittest discover -s tests -p 'test_models.py'
+      python3 -m unittest discover -s tests -p 'test_nightly_smoke.py'
+
+  - name: intent-benchmark-contract
+    description: Checks benchmark measurement and regression decisions without models.
+    category: functional
+    scopes: [pr]
+    timeout_s: 120
+    workdir: sdk
+    command: |
+      set -eu
+      cd components/model_zoo/intent
+      python3 -m unittest discover -s tests -p 'test_benchmark.py'
+
+  - name: intent-laya-benchmark
+    description: Measures Laya SDK inference with the fixed single-client workload.
+    category: performance
+    scopes: [manual, release]
+    timeout_s: 1200
+    workdir: sdk
+    command: |
+      set -eu
+      cd components/model_zoo/intent
+      PYTHONPATH="$PWD/build/python" SPACEMIT_INTENT_DOWNLOAD=0 \
+        python3 tools/benchmark.py --backend laya \
+          --provider spacemit --threads 8 --runs 100 \
+          --source-ref "$(git rev-parse HEAD)" \
+          --model-dir "$SPACEMIT_INTENT_MODEL_DIR" \
+          --output benchmark_laya.md --json benchmark_laya.json
+
+  - name: intent-kev-benchmark
+    description: Measures Kev SDK inference with the fixed single-client workload.
+    category: performance
+    scopes: [manual, release]
+    timeout_s: 1800
+    workdir: sdk
+    command: |
+      set -eu
+      cd components/model_zoo/intent
+      PYTHONPATH="$PWD/build/python" SPACEMIT_INTENT_DOWNLOAD=0 \
+        python3 tools/benchmark.py --backend kev --runs 100 \
+          --source-ref "$(git rev-parse HEAD)" \
+          --model-dir "$SPACEMIT_INTENT_KEV_MODEL_DIR" \
+          --server-path "$SPACEMIT_INTENT_KEV_SERVER_PATH" \
+          --output benchmark_kev.md --json benchmark_kev.json

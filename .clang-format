@@ -1,0 +1,12 @@
+BasedOnStyle: Google
+IndentWidth: 4
+ContinuationIndentWidth: 4
+AccessModifierOffset: -4
+ColumnLimit: 120
+AlignAfterOpenBracket: DontAlign
+AlignOperands: DontAlign
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+ConstructorInitializerIndentWidth: 4
+BreakConstructorInitializers: AfterColon
+AlignTrailingComments: false

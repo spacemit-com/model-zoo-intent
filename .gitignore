@@ -1,0 +1,12 @@
+.agents/
+build/
+dist/
+__pycache__/
+*.pyc
+*.so
+*.dylib
+*.egg-info/
+*.onnx
+*.data
+.ruff_cache/
+docs/plans/

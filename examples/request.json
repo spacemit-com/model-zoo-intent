@@ -1,0 +1,18 @@
+{
+  "state": "用户说：请把桌上的水杯拿过来。",
+  "questions": {
+    "intent": {
+      "type": "choice",
+      "instructions": "判断用户的意图。",
+      "criteria": {
+        "fetch": "请求拿取物品",
+        "chat": "普通聊天",
+        "stop": "请求停止"
+      }
+    },
+    "is_request": {
+      "type": "noul",
+      "instructions": "用户是否提出了明确的任务请求？"
+    }
+  }
+}
