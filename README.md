@@ -60,7 +60,7 @@ K1/K3 系统依赖：`spacemit-onnxruntime`（包含 C++ ORT/EP 头文件与动�
 ```bash
 # 在 Robotics SDK 根目录执行
 source build/envsetup.sh
-lunch k3-com260-unitree-go2-agent
+lunch k3-com260-unitree-go2
 cd components/model_zoo/intent
 mm
 ```
